@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.pidb
+*.db
+
+# Резервные копии Office
+~$*
+*.bak
+*.tmp
+
+# Логи
+*.log
+
+# Исполняемые файлы (опционально)
+*.exe
+*.dll
+*.pdb
